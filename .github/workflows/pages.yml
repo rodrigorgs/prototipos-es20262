@@ -29,6 +29,13 @@ jobs:
         run: |
           mkdir _site
           cp index.html _site/
+          rsync -a --prune-empty-dirs \
+            --exclude='tests/' --exclude='test*' --exclude='*.test.*' \
+            --include='*/' --include='*.html' --include='*.css' \
+            --include='*.js' --include='*.mjs' --include='*.png' \
+            --include='*.jpg' --include='*.jpeg' --include='*.svg' \
+            --include='*.webp' --include='*.md' --exclude='*' \
+            v1 v2 _site/
           for group in grupo*/; do
             mkdir "_site/$group"
             find "$group" -maxdepth 1 -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.png' \) -exec cp {} "_site/$group" \;

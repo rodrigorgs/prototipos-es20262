@@ -24,3 +24,14 @@ incluídos no artefato; testes e arquivos do Git não são publicados.
 
 Alguns protótipos referenciam relatórios em `../../relatorio/`, fora desta
 pasta. Esses relatórios não integram este repositório nem a publicação.
+
+## Versões
+
+A página inicial permite escolher entre [versão 1](v1/) e [versão 2](v2/).
+Os endereços originais `grupo01/` a `grupo10/` continuam atendendo à versão 1.
+
+A pasta `v2/` contém uma cópia dos protótipos de `../prototipo2/`, com nove
+grupos (01, 02, 03, 05, 06, 07, 08, 09 e 10) e seus relatórios. O grupo 04
+não está disponível nessa versão. Para atualizar, copie os arquivos alterados
+para `v2/` antes do commit, preservando a listagem completa em `v2/index.html`.
+A publicação inclui os módulos `.mjs` da versão 2 e exclui seus testes.
